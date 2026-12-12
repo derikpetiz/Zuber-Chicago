@@ -51,6 +51,29 @@ A Zuber é uma nova empresa de compartilhamento de caronas que está sendo lanç
    - **Hipótese Alternativa ($H_1$):** A duração média das corridas nos sábados chuvosos é diferente da duração média nos sábados com clima bom.
    - Aplicação do **Teste T de Student para amostras independentes** (`scipy.stats.ttest_ind`).
 
+
+---
+
+## ⚠️ Data source / Fonte dos dados — leia antes de executar
+
+> **Os arquivos de dados não estão neste repositório.** Sem eles, o notebook para na primeira leitura de CSV — isso é esperado, não é um erro do seu ambiente.
+
+O notebook `Zuber Chicago.ipynb` lê três arquivos gerados por consultas SQL (extração descrita em *Metodologia & Etapas*), nos caminhos absolutos usados no ambiente original de análise:
+
+| Arquivo esperado | Conteúdo usado pelo notebook | Colunas usadas |
+|---|---|---|
+| `/datasets/project_sql_result_01.csv` | Corridas por empresa de táxi | `company_name`, `trips_amount` |
+| `/datasets/project_sql_result_04.csv` | Média de corridas por bairro de destino | `dropoff_location_name`, `average_trips` |
+| `/datasets/project_sql_result_07.csv` | Corridas Loop → O'Hare em sábados, com clima | `start_ts`, `weather_conditions`, `duration_seconds` |
+
+Para reproduzir:
+
+1. Obtenha/extraia os três CSVs acima a partir da fonte SQL do projeto (eles **não** são baixados automaticamente pelo clone nem pelo `pip install`).
+2. Coloque-os em `/datasets/` com exatamente esses nomes — ou ajuste os caminhos `pd.read_csv(...)` no notebook para a pasta onde você os salvou (sem alterar a lógica da análise).
+3. Só então siga o *How to run / Como Executar* abaixo.
+
+Nenhum dado foi inventado ou substituído nesta documentação: os nomes de arquivos e colunas são os que o próprio notebook referencia. Os gráficos em `assets/` e os resultados citados neste README vêm da execução original com esses arquivos.
+
 ---
 
 ## 🛠️ Tecnologias Utilizadas
