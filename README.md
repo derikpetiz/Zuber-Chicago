@@ -1,5 +1,7 @@
 # 🚕 Zuber Chicago: Análise de Mobilidade & Teste de Hipóteses Estatísticas
 
+> **Result:** Rainy Saturdays add 6-8 minutes to Loop to O'Hare trips (t-test, p < 0.05); Loop and River North lead drop-offs.
+
 ## 📌 Contexto & Objetivo
 A Zuber é uma nova empresa de compartilhamento de caronas que está sendo lançada em Chicago. O objetivo deste projeto é analisar padrões de mobilidade urbana, entender as preferências dos passageiros em relação às empresas de táxi/transporte e testar a hipótese estatística sobre o impacto das condições meteorológicas (dias chuvosos) na duração das corridas.
 
@@ -60,4 +62,6 @@ A Zuber é uma nova empresa de compartilhamento de caronas que está sendo lanç
 ## 🚀 Como Executar o Projeto
 1. Clone o repositório:
    ```bash
-   git clone [https://github.com/derikpetiz/Zuber-Chicago.git](https://github.com/derikpetiz/Zuber-Chicago.git)
+   git clone https://github.com/derikpetiz/Zuber-Chicago.git
+```
+## Limitations- Observational data; weather effect is associational, not causal proof.
