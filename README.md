@@ -66,4 +66,5 @@ A Zuber é uma nova empresa de compartilhamento de caronas que está sendo lanç
 ```
 ```
 
-## Limitations- Observational data; weather effect is associational, not causal proof.
+## Limitations
+- Observational data; weather effect is associational, not causal proof.
