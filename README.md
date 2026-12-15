@@ -54,25 +54,17 @@ A Zuber é uma nova empresa de compartilhamento de caronas que está sendo lanç
 
 ---
 
-## ⚠️ Data source / Fonte dos dados — leia antes de executar
+## 🧪 Dados / Data — amostra sintética / synthetic sample
 
-> **Os arquivos de dados não estão neste repositório.** Sem eles, o notebook para na primeira leitura de CSV — isso é esperado, não é um erro do seu ambiente.
+**PT:** Ao clonar este repositório, o notebook executa com os CSVs sintéticos versionados em `data/sample/`:
 
-O notebook `Zuber Chicago.ipynb` lê três arquivos gerados por consultas SQL (extração descrita em *Metodologia & Etapas*), nos caminhos absolutos usados no ambiente original de análise:
+- `data/sample/project_sql_result_01.csv`
+- `data/sample/project_sql_result_04.csv`
+- `data/sample/project_sql_result_07.csv`
 
-| Arquivo esperado | Conteúdo usado pelo notebook | Colunas usadas |
-|---|---|---|
-| `/datasets/project_sql_result_01.csv` | Corridas por empresa de táxi | `company_name`, `trips_amount` |
-| `/datasets/project_sql_result_04.csv` | Média de corridas por bairro de destino | `dropoff_location_name`, `average_trips` |
-| `/datasets/project_sql_result_07.csv` | Corridas Loop → O'Hare em sábados, com clima | `start_ts`, `weather_conditions`, `duration_seconds` |
+Esses dados servem apenas para demonstrar o fluxo da análise e **não reproduzem os resultados originais** descritos neste README; números, gráficos e testes obtidos a partir da amostra podem diferir. Para usar os dados originais, coloque os três CSVs em `data/` ou em `/datasets/`: o notebook procura cada arquivo primeiro em `data/`, depois em `/datasets/` e, por fim, em `data/sample/`.
 
-Para reproduzir:
-
-1. Obtenha/extraia os três CSVs acima a partir da fonte SQL do projeto (eles **não** são baixados automaticamente pelo clone nem pelo `pip install`).
-2. Coloque-os em `/datasets/` com exatamente esses nomes — ou ajuste os caminhos `pd.read_csv(...)` no notebook para a pasta onde você os salvou (sem alterar a lógica da análise).
-3. Só então siga o *How to run / Como Executar* abaixo.
-
-Nenhum dado foi inventado ou substituído nesta documentação: os nomes de arquivos e colunas são os que o próprio notebook referencia. Os gráficos em `assets/` e os resultados citados neste README vêm da execução original com esses arquivos.
+**EN:** Cloning this repository runs the notebook on the synthetic CSVs versioned in `data/sample/` (the three paths listed above). They only demonstrate the analysis workflow and **do not reproduce the original results** described in this README; figures, charts and tests obtained from the sample may differ. To use the original data, place the three CSVs in `data/` or `/datasets/`: the notebook looks for each file in `data/` first, then in `/datasets/`, and finally in `data/sample/`.
 
 ---
 
@@ -117,8 +109,3 @@ Nenhum dado foi inventado ou substituído nesta documentação: os nomes de arqu
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Derik_Petiz-blue.svg)](https://www.linkedin.com/in/derikpetiz)
 [![GitHub](https://img.shields.io/badge/GitHub-derikpetiz-black.svg)](https://github.com/derikpetiz)
----
-
-## 🧪 Dados de amostra (sintéticos) / Sample data (synthetic)
-
-> **Nota:** Os CSVs em `data/sample/` (`data/sample/project_sql_result_01.csv`, `data/sample/project_sql_result_04.csv` e `data/sample/project_sql_result_07.csv`), gerados por `make_sample_data.py` na raiz do repositório, são **dados sintéticos**. Eles servem apenas para demonstrar o pipeline de análise e **não reproduzem os resultados originais** citados neste README, que vieram da execução com os conjuntos originais. Para experimentar com a amostra, aponte os caminhos `pd.read_csv(...)` do notebook para esses caminhos relativos em `data/sample/`.
