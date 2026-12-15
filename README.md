@@ -117,3 +117,8 @@ Nenhum dado foi inventado ou substituído nesta documentação: os nomes de arqu
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Derik_Petiz-blue.svg)](https://www.linkedin.com/in/derikpetiz)
 [![GitHub](https://img.shields.io/badge/GitHub-derikpetiz-black.svg)](https://github.com/derikpetiz)
+---
+
+## 🧪 Dados de amostra (sintéticos) / Sample data (synthetic)
+
+> **Nota:** Os CSVs em `data/sample/` (`data/sample/project_sql_result_01.csv`, `data/sample/project_sql_result_04.csv` e `data/sample/project_sql_result_07.csv`), gerados por `make_sample_data.py` na raiz do repositório, são **dados sintéticos**. Eles servem apenas para demonstrar o pipeline de análise e **não reproduzem os resultados originais** citados neste README, que vieram da execução com os conjuntos originais. Para experimentar com a amostra, aponte os caminhos `pd.read_csv(...)` do notebook para esses caminhos relativos em `data/sample/`.
